@@ -1,0 +1,72 @@
+class Factory:
+    a=12
+    def hello():
+        print("hello")
+print(Factory.a)
+Factory.hello()
+class Animal:
+    a=12
+    def hi():
+        print("hola")
+print(Animal.a)
+Animal.hi()
+class Animal:
+    a=13
+    def hello():
+        print("hola")
+print(Animal.a)
+class Factorymumbai:#Inheritance
+    a="I am an attribute inside Factory"
+    def hello():
+        print("hello I am a method inside Factory")
+class Factorypune(Factorymumbai):
+    pass
+obj=Factorymumbai
+obj2=Factorypune
+print(obj.a)
+print(obj2.hello())
+class Animal:#Inheritance
+    def __init__(self,name):
+        self.name=name
+    def show(self):
+        print(f"your name is {self.name}")
+class Human(Animal):
+    pass
+person1=Human("Akarsh")
+person1.show()
+class Animal:
+    name1="Hero"
+class Person:
+    name2="Aved"
+class Bubble(Animal,Person):
+    name3="Zack"
+obj=Bubble()
+print(obj.name1)
+class Animal:
+    def __init__(self,name):
+        self.name=name
+        def show(self):
+            print(f"your name is {self.name}")
+a=[1,2,4,7,7,5]
+smallest=a[0]
+second_smallest=a[0]
+for i in a:
+    if i<smallest:
+        second_smallest=smallest
+        smallest=i
+    elif i<second_smallest:
+        second_smallest=i
+print(second_smallest)
+a=[1,1,2,2,2,3,3]
+set_list=list(set(a))
+print(set_list)
+
+
+
+
+
+
+
+
+
+
